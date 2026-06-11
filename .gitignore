@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+data/structured_store.json
+*.ann
